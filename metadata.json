@@ -1,0 +1,6 @@
+{
+  "name": "GovBenefits India",
+  "description": "Unified platform to simplify public schemes. Discover, check eligibility, and apply for state and central government services in one place.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
